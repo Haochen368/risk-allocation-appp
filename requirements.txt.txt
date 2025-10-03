@@ -1,0 +1,6 @@
+streamlit>=1.29
+pandas>=2.0
+numpy>=1.24
+akshare>=1.13.68
+yfinance>=0.2.40
+requests
